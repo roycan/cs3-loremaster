@@ -51,7 +51,7 @@ class Slime(Villain):
     """
 
     def __init__(self, x: int, y: int):
-        super().__init__("Slime", x, y, hp=10, attack_power=3)
+        super().__init__("Slime", x, y, hp=10, attack_power=99)  # make it truly dangerous
 
     def act(self, view):
         dx, dy = view.get_direction_toward_hero(self)
