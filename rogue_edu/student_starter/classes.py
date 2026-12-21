@@ -75,7 +75,8 @@ class Elder(NPC):
 
     def interact(self, view):
         return SpeakAction(
-            "Two slimes now guard this grove -- keep your back to a corner!"
+            "Two slimes now guard this grove, traveler. They strike only when close "
+            "-- keep your back to a corner!"
         )
 
     def symbol(self) -> str:
