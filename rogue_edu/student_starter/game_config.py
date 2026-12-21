@@ -42,7 +42,6 @@ def create_game() -> GameEngine:
         ("Rock", 5, 4),
         ("Pillar", 6, 2),
         ("Pillar", 2, 5),
-	("Pillar", 8, 2),
     ]:
         game.add_wall(Wall(name, x, y))
 
